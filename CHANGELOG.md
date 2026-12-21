@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 (unreleased)
+## 2.0.0 (2026-12-21)
 
 - First release: step definitions for JupyterLab 4.7 (and the Notebook 7.7 pages) on webship-js 2.0.22: the password
   or token login, the frame (menus, side panels, tabs, launcher), the file browser, cells (write, run, outputs, errors,
