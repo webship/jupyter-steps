@@ -9,3 +9,4 @@ videos/
 .DS_Store
 tests/reports/*.txt
 __pycache__/
+.ipynb_checkpoints/
