@@ -1,0 +1,12 @@
+{
+  "@jupyterlab/docmanager-extension:plugin": {
+    "autosave": false
+  },
+  "@jupyterlab/notebook-extension:tracker": {
+    "kernelShutdown": true
+  },
+  "@jupyterlab/apputils-extension:notification": {
+    "fetchNews": "false",
+    "checkForUpdates": false
+  }
+}
